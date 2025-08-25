@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ChillCAST",
+  "version": "0.1",
+  "description": "Watch synced videos with friends using custom controls.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["*://*.youtube.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["*://*.youtube.com/*"],
+    "js": ["content.js"]
+  }]
+}

@@ -1,0 +1,21 @@
+# Chrome/Brave Extension Build Ignore
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Build output
+dist/
+build/
+*.crx
+
+# Logs and debug
+*.log
+npm-debug.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
